@@ -1,4 +1,4 @@
-# Myntra FitConfidence
+#FitConfidence
 ### Product Management Case Study | Men's T-Shirts
 
 ![Status](https://img.shields.io/badge/Stage-Product_Discovery_%26_Planning-blue)
