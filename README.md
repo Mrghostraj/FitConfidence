@@ -28,6 +28,19 @@ Online apparel shoppers cannot physically assess garment fit prior to purchase. 
 
 ---
 
+## 🚧 Work in Progress (Current Phase: Prototyping)
+
+I am currently designing and iterating on the interactive UI/UX flows for **FitConfidence**. You can explore the live wireframes and user journey directly in Figma:
+
+* **Interactive Prototype:** [View FitConfidence Figma Prototype](https://www.figma.com/proto/raSlatcj5V990mkazbgrCM/FitConfidence?node-id=0-1&prev-plan-id=1326597459268245662&prev-plan-type=team&prev-selected-view=recentsAndSharing&prev-tab=recently-viewed)
+
+### Roadmap & Status
+- [x] Problem Discovery & User Research
+- [x] Product Requirements Document (PRD) & User Flows
+- [ ] **UI/UX Prototyping in Figma** *(In Progress)*
+- [ ] Usability Testing & Iteration
+- [ ] Final Case Study & Metrics Documentation
+
 ## Research Snapshot
 An exploratory 18-question Google Forms survey collected **16 submissions**, of which **$n = 14$ respondents** purchased T-Shirts online within the past 6 months and qualified for core analysis. Within this directional convenience sample:
 - **85.7% (12/14)** have received an online T-Shirt that did not fit as expected (*frequently* or *sometimes*).
